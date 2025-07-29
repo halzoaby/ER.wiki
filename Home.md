@@ -117,74 +117,39 @@ composition: 24.2% Fluoro-Sorb; 0.12% Guar Gum; 75.7% Water.
 
 <p>(For full experimental data, see linked reports and publications.)</p>
 <hr>
-<h2>📚 Key Publications &amp; Links</h2>
-<ul>
-<li>
-<p><a href="https://www.nae.usace.army.mil/Portals/74/docs/Topics/FTDevens/Fort-Devens-PFAS-RI-Area-3-PSCS.pdf">Site Demonstration Plan (Full PDF)</a></p>
-</li>
-<li>
-<p>EPA Method References: 1313, 1314, 1633</p>
-</li>
-<li>
-<p>Fluoro-Sorb® Product Page: <a href="https://www.cetco.com/FluoroSorb">https://www.cetco.com/FluoroSorb</a></p>
-</li>
-<li>
-<p><a href="https://www.serdp-estcp.org/projects/details/ER21-5229">ESTCP Project Summary Page (if available)</a></p>
-</li>
-</ul>
-<hr>
-<h2>🖼 Posters, Reports, and Presentations</h2>
-<blockquote>
-<p>🔗 Add links to:</p>
-</blockquote>
-<ul>
-<li>
-<p>Project poster PDF(s)</p>
-</li>
-<li>
-<p>Conference presentations</p>
-</li>
-<li>
-<p>Final technical report</p>
-</li>
-<li>
-<p>Journal articles or manuscripts</p>
-</li>
-<li>
-<p>Repository with simulation/modeling code if applicable</p>
-</li>
-</ul>
-<p><em>(You can host these directly in your GitHub repo's <code inline="">/docs/</code> or <code inline="">/assets/</code> folders and link them here.)</em></p>
-<hr>
-<h2>💡 Lessons Learned</h2>
-<ul>
-<li>
-<p><strong>Spoils management</strong> remains a logistical and regulatory challenge.</p>
-</li>
-<li>
-<p>Suction lysimeter performance was sensitive to installation accuracy.</p>
-</li>
-<li>
-<p>Jet grouting showed scalability with minor grout bleed control improvements.</p>
-</li>
-<li>
-<p>Technology is promising for <strong>3D PFAS source zone containment</strong> at other DoD and industrial sites.</p>
-</li>
-</ul>
-<hr>
-<h2>🏗 Future Work</h2>
-<ul>
-<li>
-<p>Extend monitoring beyond demonstration to validate <strong>long-term PFAS stability</strong>.</p>
-</li>
-<li>
-<p>Scale up to larger sites and test in <strong>heterogeneous geologic conditions</strong>.</p>
-</li>
-<li>
-<p>Compare performance with <strong>soil washing</strong> and <strong>thermal treatment</strong> alternatives.</p>
-</li>
-<li>
-<p>Evaluate <strong>cost-benefit over lifecycle</strong> of remediation strategy.</p>
-</li>
-</ul>
+
+<h2>📚 Key Publications & References</h2>
+
+- [Analytical Protocols](https://utexas.box.com/s/ws782ehane48nsb2cnar3q9qe29bm6qt)
+
+- [Standard Operating Procedures](https://utexas.box.com/s/qqg1h4a0e6lhpya4r0ss2ya64m5u1r0x)
+
+- [Site Demonstration Plan](https://utexas.box.com/s/mx5zpwa8acs4z67nlipfazb6dhi05xvi)
+
+- [Site Selection Memo](https://utexas.box.com/s/0jllh79dii8ksmgkgwazb97f1d3nt521)
+
+- [Project Posters](https://utexas.box.com/s/r0wjilkc3tk8o55gxvbvybtqdlsr5iqn)
+
+- **Final Technical Report**  
+
+- **Peer-Reviewed Journal Articles**  
+
+- **Conference Papers**
+
+- **EPA Method References**  
+  - [EPA Method 1313](https://www.epa.gov/sites/default/files/2017-10/documents/method_1313_-_final_8-3-17.pdf)
+  - [EPA Method 1314](http://epa.gov/sites/default/files/2017-10/documents/method_1314_-_final_8-3-17.pdf)
+  - [EPA Method 1633](https://www.epa.gov/system/files/documents/2024-12/method-1633a-december-5-2024-508-compliant.pdf)
+
+- [Fluoro-Sorb® Product Page](https://www.cetco.com/FluoroSorb)
+
+- [ESTCP Project Summary Page](https://www.serdp-estcp.org/projects/details/ER21-5229)](https://serdp-estcp.mil/projects/details/dd714328-28f5-439f-8734-b48bf63123ff/er21-5229-project-overview)
+
+
+
+
 ---
+
+<h2>💡 Lessons Learned</h2>
+
+<h2>🏗 Future Work</h2>
