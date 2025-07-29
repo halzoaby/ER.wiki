@@ -1,4 +1,4 @@
-# <strong>ESTCP Project ER21-5229<strong>
+<strong>ESTCP Project ER21-5229<strong>
 
 <h2>📄 Project Title</h2>
 <p><strong>Comprehensive Assessment of Applying Modified Clays using Jet Grouting for In-Situ Isolation of PFAS Source Zones</strong><br>
@@ -114,7 +114,92 @@ composition: 24.2% Fluoro-Sorb; 0.12% Guar Gum; 75.7% Water.
 </li>
 
 <p>(For full experimental data, see linked reports and publications.)</p>
+
+</ul>
 <hr>
+
+
+<h2>🔬 Lessons learned</h2>
+<li>
+<strong>Slurry Composition Requires Fine-Tuning:</strong> Initial grout formulations using Fluoro-Sorb® and water alone exhibited limitations in terms of rheological stability and cohesion. To achieve a pumpable and homogeneous slurry, further refinement of the formulation is required, including evaluation of additives that do not compromise permeability.
+  </li><br>
+  <li>
+    <strong>Cement Addition Improved Stability but Reduced Permeability:</strong> Incorporating cement into the mix improved the internal stability and workability of the slurry, allowing for more consistent delivery. However, this significantly reduced the final material’s permeability, conflicting with the original intent of a <em>permeable adsorptive barrier</em>. This tradeoff highlights the need to balance physical integrity with hydraulic performance.
+  </li><br>
+  <li>
+    <strong>Barrier Function vs. Structural Integrity Tradeoff:</strong> A key takeaway is the need for a dedicated study to evaluate the minimum structural requirements for in-situ placement (e.g., to maintain shape and continuity), versus the hydraulic conductivity needed for PFAS-laden water to interact with the sorbent effectively.
+  </li><br>
+  <li>
+    <strong>Alternative Non-Cementitious Additives Should Be Investigated:</strong> To preserve permeability while enhancing slurry stability, alternative binders or viscosity modifiers that do not significantly reduce flow-through need to be evaluated. These may include bentonite blends, polymers, or low-dosage stabilizers.
+  </li><br>
+  <li>
+    <strong>Permeability Testing is Critical for Future Formulations:</strong> Any candidate formulation should be tested not only for sorption performance but also for <em>permeability under field-relevant hydraulic gradients</em>, to ensure the barrier allows water migration while retaining PFAS.
+  </li><br>
+  <li>
+    <strong>PFAS Leaching Performance Must Be Validated:</strong> Final grout compositions should undergo both bench-scale and column-scale testing to confirm their ability to limit PFAS leaching under realistic subsurface flow and transport conditions.
+  </li>
+
+<hr>
+
+
+## 🔬 Future Work
+
+The following tasks are proposed under a one-year extension to advance the technology toward deployment readiness:
+
+- **Finalize Publications**
+  - Submit peer-reviewed journal articles covering laboratory experiments and transport modeling.
+  - Disseminate technical findings to both scientific and regulatory communities.
+
+- **Complete Project Reporting**
+  - Prepare and deliver a comprehensive final report to ESTCP fulfilling contractual and technical obligations.
+
+- **Grout Workability, Filtration, and Strength Testing**
+  - Evaluate grout compositions using lower cement content to balance strength and permeability.
+  - Conduct Marsh funnel and pressure filtration tests to simulate field jet grouting conditions.
+  - Assess structural integrity via Unconfined Compression Strength (UCS) testing.
+
+- **Design Charts & Modeling Tools**
+  - Generate constructability design charts relating grout characteristics to rainfall scenarios and permeability (K·depth).
+  - Update HYDRUS modeling with new mix designs to refine risk assessments.
+
+- **Batch Sorption & Aging Studies**
+  - Perform limited PFAS batch tests using the optimized grout mixes.
+  - Conduct accelerated aging with 10 wet-dry cycles to assess long-term retention.
+  - Total PFAS analysis samples estimated: 7–9.
+
+- **Technical Deliverables**
+  - Data from these efforts will directly inform field implementation plans.
+  - Ensure readiness for future resumption of full-scale demonstration.
+
+---
+
+## 🏗 Recommended Field Demonstration
+
+Although currently unfunded, the full-scale field demonstration remains a core objective:
+
+- **In Situ Barrier Installation**
+  - Apply the optimized grout formulation (24.2% Fluoro-Sorb®, 0.12% Guar Gum, 75.7% water) via jet grouting.
+  - Construct vertical and horizontal adsorptive barrier elements around the PFAS source zone.
+
+- **Performance Monitoring Infrastructure**
+  - Use pre-installed suction lysimeters, pressure transducers, and sampling ports to track PFAS migration and barrier performance.
+
+- **3D Subsurface Imaging**
+  - Validate barrier integrity through non-destructive underground geophysical imaging (e.g., electrical resistivity tomography).
+
+- **Spoils Management**
+  - Analyze grout spoils for PFAS stability and environmental compliance.
+
+- **Barrier Effectiveness Validation**
+  - Monitor hydraulic conditions and breakthrough profiles over time to assess in-field performance.
+
+
+
+<hr>
+
+
+
+
 
 <h2>📚 Key Publications & References</h2>
 
@@ -142,12 +227,3 @@ composition: 24.2% Fluoro-Sorb; 0.12% Guar Gum; 75.7% Water.
 - [Fluoro-Sorb® Product Page](https://www.cetco.com/FluoroSorb)
 
 - [ESTCP Project Summary Page](https://www.serdp-estcp.org/projects/details/ER21-5229)](https://serdp-estcp.mil/projects/details/dd714328-28f5-439f-8734-b48bf63123ff/er21-5229-project-overview)
-
-
-
-
----
-
-<h2>💡 Lessons Learned</h2>
-
-<h2>🏗 Future Work</h2>
