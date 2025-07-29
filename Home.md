@@ -226,4 +226,4 @@ Although currently unfunded, the full-scale field demonstration remains a core o
 
 - [Fluoro-Sorb® Product Page](https://www.cetco.com/FluoroSorb)
 
-- [ESTCP Project Summary Page](https://www.serdp-estcp.org/projects/details/ER21-5229)](https://serdp-estcp.mil/projects/details/dd714328-28f5-439f-8734-b48bf63123ff/er21-5229-project-overview)
+- [ESTCP Project Summary Page](https://serdp-estcp.mil/projects/details/dd714328-28f5-439f-8734-b48bf63123ff/er21-5229-project-overview)
