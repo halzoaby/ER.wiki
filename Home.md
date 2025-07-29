@@ -1,10 +1,15 @@
 Welcome to the ER wiki!
-<html><head></head><body><h1>💧 Technology Transfer Project: In-Situ PFAS Remediation Using Modified Clays and Jet Grouting</h1>
+
 <h2>📄 Project Title</h2>
 <p><strong>Comprehensive Assessment of Applying Modified Clays using Jet Grouting for In-Situ Isolation of PFAS Source Zones</strong><br>
 <strong>ESTCP Project ID:</strong> ER21-5229</p>
+
 <h2>🧪 Project Summary</h2>
-<p>This project demonstrates an innovative field-scale remediation strategy that uses <strong>jet grouting combined with modified clays (Fluoro-Sorb®)</strong> to create precision-placed isolation barriers at PFAS-contaminated source zones. The field demonstration occurred at <strong>Former Fort Devens Army Installation</strong> (AOC 31, a fire training area) in Devens, Massachusetts.</p>
+<p>Per- and polyfluoroalkyl substances (PFAS), including PFOS and PFOA, are highly persistent in the environment and difficult to treat using conventional methods. While the USEPA’s PFAS Action Plan calls for enforceable groundwater cleanup standards, effective technologies are still needed to stabilize PFAS at their source and prevent ongoing leaching into groundwater—particularly at Department of Defense (DoD) sites where long-term liability and costs are major concerns.
+
+This project aims to **field-validate the use of jet grouting with modified clays** as an in-situ stabilization method for PFAS source zones. Compared to traditional remediation approaches like thermal treatment, landfilling, or soil washing—which are costly, energy intensive, or still under development—this method offers a scalable and potentially less disruptive alternative. The approach builds on successful bench-scale and small field trials by the project team using Fluoro-Sorb® clay to bind PFAS in place.
+
+In this full-scale demonstration, jet grouting will be used to construct **targeted isolation cutoff elements**—vertical walls and a base layer—around a PFAS hot spot at a former fire training area. The project will evaluate the performance of these elements, investigate continuity, assess PFAS stability within the resulting spoils, and deliver a practical solution for sites with deep groundwater tables. It will also compare this technology to other PFAS source zone treatment methods. The field demonstration will take place at <strong>Former Fort Devens Army Installation</strong> (AOC 31, a fire training area) in Devens, Massachusetts.</p>
 <p>The work is sponsored by the <strong>Environmental Security Technology Certification Program (ESTCP)</strong> and aims to deliver a scalable, low-waste, and cost-effective remediation technology for Department of Defense (DoD) facilities with deep vadose zones.</p>
 <hr>
 <h2>🧑‍🔬 Principal Investigators</h2>
@@ -35,13 +40,13 @@ Welcome to the ER wiki!
 <p>Evaluate the effectiveness of Fluoro-Sorb® P in reducing PFAS leaching</p>
 </li>
 <li>
-<p>Compare treated vs untreated zones under simulated rainfall</p>
+<p>Compare treated vs untreated zones under an induced hydraulic gradiant </p>
 </li>
 <li>
 <p>Assess construction challenges, stability, and long-term performance</p>
 </li>
 <li>
-<p>Provide DoD with a treatment option for PFAS source zones with <strong>deep groundwater tables</strong></p>
+<p>Provide DoD with a treatment option for PFAS source zones with <strong>deep groundwater table</strong></p>
 </li>
 </ul>
 <hr>
@@ -206,6 +211,12 @@ The work is sponsored by the **Environmental Security Technology Certification P
 
 * **Fluoro-Sorb® P** is a commercially available clay designed to sorb PFAS compounds.
 * Applied as a slurry during jet grouting.
+The remediation material used is **Fluoro-Sorb®**, a commercially available modified clay designed to sorb PFAS compounds.
+
+- Proven in bench-scale and field-scale studies to reduce PFAS leaching below regulatory screening levels (e.g., USEPA and DoD criteria).
+- Compatible with both jet grouting and traditional soil mixing due to its particle size.
+- Easily mixed with water, cement, and other additives to create a slurry with the necessary viscosity and stability for high-pressure injection.
+- Can endure the high flow rates and pressures required in jet grouting operations.
 
 ### Jet Grouting
 
