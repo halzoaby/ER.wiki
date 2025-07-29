@@ -1,8 +1,8 @@
-Welcome to the ER wiki!
+# <strong>ESTCP Project ER21-5229<strong>
 
 <h2>📄 Project Title</h2>
 <p><strong>Comprehensive Assessment of Applying Modified Clays using Jet Grouting for In-Situ Isolation of PFAS Source Zones</strong><br>
-<strong>ESTCP Project ID:</strong> ER21-5229</p>
+ESTCP Project ID:</strong> ER21-5229</p>
 
 <h2>🖼 Graphical Abstract</h2>
 
@@ -52,7 +52,7 @@ In this full-scale demonstration, jet grouting will be used to construct **targe
 <p>Assess construction challenges, stability, and long-term performance</p>
 </li>
 <li>
-<p>Provide DoD with a treatment option for PFAS source zones with <strong>deep groundwater table</strong></p>
+<p>Provide DoD with a treatment option for PFAS source zones with deep groundwater table</p>
 </li>
 </ul>
 <hr>
@@ -88,8 +88,6 @@ The process involves:
 - Critical for quantifying PFAS flux over time and validating barrier effectiveness during water flow.
 
 
----
-
 </ul>
 <hr>
 <h2>🧪 Site Demonstration Design</h2>
@@ -107,7 +105,7 @@ Hydraulic Gradient | Constant-head flooding system used to induce leaching
 <h2>📊 Results Snapshot</h2>
 <ul>
 <li>
-<p>Amendment of PFAS contaminated soil with <strong>Fluoro-Sorb® P</strong> reduced PFAS concentrations to less than the EPA regulatory levels for PFOS and PFOA and >99.8% for all other PFAS. This was observed in bench-scale and column testing.
+<p>Amendment of PFAS contaminated soil with <strong>Fluoro-Sorb® P</strong> reduced PFAS concentrations in the leachate to less than the EPA regulatory levels for PFOS and PFOA and >99.8% for all other PFAS. This was observed in bench-scale and column testing.
 </li>
 <li>
 <p>Based on the comprehensive testing results, the grout formulation based on 5% Fluoro-Sorb and
